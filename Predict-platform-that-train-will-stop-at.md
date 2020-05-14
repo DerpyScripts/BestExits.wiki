@@ -66,3 +66,12 @@ This will return the platform number and direction of the train arriving at Bank
   "error": "Invalid previous_id"
 }
 ```
+
+#### Possible errors
+| Error message         | Explanation                                                                      |
+| --------------------- | -------------------------------------------------------------------------------- |
+| "Invalid api_key"     | The API key you submitted isn't valid. Contact for more information.             |
+| "Invalid station_id"  | `station_id` does not match an Underground, Overground or DLR station.           |
+| "Invalid previous_id" | `previous_id` doesn't match any stations adjacent to `station_id`.               |
+| "Data not available"  | Data for `station_id` hasn't been collected yet.                                 |
+| "Rate limit reached"  | Currently not used, but may be implemented in the future.                        |
