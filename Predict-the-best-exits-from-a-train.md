@@ -99,6 +99,7 @@ This should return the platform number and direction of the train arriving at Ba
 #### Possible errors
 | Error message         | Explanation                                                                      |
 | --------------------- | -------------------------------------------------------------------------------- |
+| "Invalid api_key"     | The API key you submitted isn't valid. Contact for more information.             |
 | "Invalid station_id"  | `station_id` does not match an Underground, Overground or DLR station.           |
 | "Invalid platform_no" | `platform_no` isn't numeric or doesn't match a platform at `station_id`.         |
 | "Invalid previous_id" | `previous_id` doesn't match any stations adjacent to `station_id`.               |
