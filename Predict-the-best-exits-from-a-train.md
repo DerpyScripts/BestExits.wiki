@@ -7,7 +7,7 @@ This endpoint returns the best section of a train to be in for a fast exit off t
 
 ### Request URL
 ```
-[NOT AVAILABLE YET]/platform/exits
+https://arturs.site/apis/bestexits/platform/exits
 ```
 
 ### Parameters
@@ -50,7 +50,7 @@ This endpoint returns the best section of a train to be in for a fast exit off t
 
 ### Example request (specific platform)
 ```
-[NOT AVAILABLE YET]/platform/exits?station_id=940GZZLUGFD&platform_no=1&api_key=210c6efe0436ffd1bb28bf236ad75f83
+https://arturs.site/apis/bestexits/platform/exits?station_id=940GZZLUGFD&platform_no=1&api_key=210c6efe0436ffd1bb28bf236ad75f83
 ```
 This will return the best exits from platform 1 (westbound) at Greenford (GFD). In this case there are 2 exits: one to the station exit, the other to the National Rail bay platform. The best carriage and door are null for the interchange<sup>[3]</sup> because the two platforms are adjacent.
 
@@ -84,7 +84,7 @@ This will return the best exits from platform 1 (westbound) at Greenford (GFD). 
 
 ### Example request (error)
 ```
-[NOT AVAILABLE YET]/platform/exits?station_id=940GZZLUBAN&previous_id=940GZZLUHBN&api_key=210c6efe0436ffd1bb28bf236ad75f83
+https://arturs.site/apis/bestexits/platform/exits?station_id=940GZZLUBAN&previous_id=940GZZLUHBN&api_key=210c6efe0436ffd1bb28bf236ad75f83
 ```
 This should return the platform number and direction of the train arriving at Bank (BAN) from Holborn (HBN). However this returns an error as the station named in `previous_id` must be exactly one stop away.
 
