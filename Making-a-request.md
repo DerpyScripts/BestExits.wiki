@@ -1,7 +1,7 @@
 ### Request URL
 The URL of your request must start with the following base URL:
 ```
-[NOT AVAILABLE YET]
+https://arturs.site/apis/bestexits
 ```
 Followed by one of the following endpoints:
 * [/platform/predict](https://github.com/DerpyScripts/BestExits/wiki/Predict-platform-that-train-will-stop-at)
