@@ -47,7 +47,7 @@ https://arturs.site/apis/bestexits/platform/exits
 
 <sup>[1]</sup> If you specify `platform_no`, this value is equal to the value you specified. If you specified `previous_id`, this will contain a prediction of what platform the train may arrive on. If we are unable to predict the single platform, this value will be an array containing all the possible platforms.  
 <sup>[2]</sup> When you specify `previous_id` instead of a `platform_no`, this value may be equal to `null` for some stations if we are unable to accurately predict what platform the train will arrive at.  
-<sup>[3]</sup> There are specific exit naming rules that we follow, so you can programmatically determine what each exit leads to. [More info](https://gogle.com).  
+<sup>[3]</sup> There are specific exit naming rules that we follow, so you can programmatically determine what each exit leads to. [More info](https://github.com/DerpyScripts/BestExits/wiki/Rules-for-naming-exits).  
 <sup>[4]</sup> If the exit off the platform is large, or two platforms are adjacent to each other, the `carriage` and/or `door` may be equal to null (`door` will never be specified if carriage is `null`).
 
 ***
