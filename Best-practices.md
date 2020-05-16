@@ -17,3 +17,9 @@
 **2)** If the API returns a specific door and the side at which the doors will open, you can show this information too. Please note that this information is not available for all platforms and/or stations.  
 **3)** If there are multiple exits off the platform and you know what exit or interchange the user needs, only display the information for that exit, as shown in previous images. If the exit is at the end of the journey or you do not know the next interchange, present the user with a dropdown select containing each exit to choose what information they want to see.  
 **4)** Try not to show too much information together as this could confuse the user. Try to get your content as specific to their needs as possible.
+
+***
+
+If showing the best section of the train for the last leg of the journey, you should not show exits where the `exit.name` is equal to `null`, as those exits are for interchanges only. Similarly, you should not include exits where `exit.name` is not equal to null as those are street-level exits from the station, not interchanges.  
+In between two legs of a journey, you should only include the exit that matches the next leg of their journey, using `exit.mode`, `exit.line` and `exit.direction` to determine which one is relevant to the user.  
+For example, if the user is taking the Central line to Oxford Circus then taking the Victoria line down to Green Park, you should suggest the exit which leads down to the southbound Victoria line from the eastbound Central line platform, ignoring any exit that references the street-level exit or the Bakerloo line platforms.
