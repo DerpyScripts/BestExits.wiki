@@ -7,4 +7,4 @@ When the exit type is set to `"exit"`, the name of the exit off the platform wil
 The only exception to this is when there is a major landmark near the exit, such as Harrod's or the O2 arena, in which case the exit will be named after them instead of the streets.
 
 ### For type `interchange`
-When the exit type is set to `"interchange"`, the interchange will not be named as they should not be displayed to the user at the end of the journey, but rather be displayed between two steps of the journey where they need to change trains. Please use the `mode`, `line` and `direction` options to determine if the interchange is relevant to the user.
+When the exit type is set to `"interchange"`, the interchange will not be named (will be equal to `null`) as they should not be displayed to the user at the end of the journey, but rather be displayed between two steps of the journey where they need to change trains. Please use the `mode`, `line` and `direction` options to determine if the interchange is relevant to the user.
