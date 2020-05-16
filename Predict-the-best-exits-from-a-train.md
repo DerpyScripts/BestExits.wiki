@@ -27,24 +27,28 @@ https://arturs.site/apis/bestexits/platform/exits
 | ------------ | ------------------------------------------------------------------------ |
 | `success`    | `true` by default, `false` if error occurred.                            |
 | `platform`   | Platform number that you specified or was predicted<sup>[1]</sup>.       |
-| `direction`  | The direction in which the train is travelling. Possible values: [`"northbound"`, `"eastbound"`, `"southbound"`, `westbound`].                                              |
+| `direction`  | The direction in which the train is travelling. Possible values: [`"northbound"`, `"eastbound"`, `"southbound"`, `"westbound"`].                                            |
 | `side`       | The side on which the doors of the train will open at the platform. Possible values: [`"left"`, `"right"`, `"both"`, `null`]<sup>[2]</sup>.                                               |
 | `exits`      | Array containing Exit objects that represent each exit off the platform. |
 
 #### Exit object
 | Parameter    | Value                                                                    |
 | ------------ | ------------------------------------------------------------------------ |
-| `name`       | The name of the exit.                                                    |
-| `type`       | Type of exit. Possible values: [`"exit"`, `"interchange"`, `"mixed"`].   |
+| `name`       | The name of the exit off the platform<sup>[3]</sup>.                     |
+| `type`       | Type of exit. Possible values: [`"exit"`, `"interchange"`].              |
+| `mode`       | Travel mode of the next platform. Possible values: [`"underground"`, `"overground"`, `"dlr"`, `"tfl-rail"`, `"national-rail"`]                                                          |
+| `line`       | Tube line if `mode` is `"underground"`, `null,` for any other value.     |
+| `direction`  | Direction of next platform. Possible values: [`"northbound"`, `"eastbound"`, `"southbound"`, `"westbound"`, `null`]. Null if there are multiple platforms that don't go in the same direction. |
 | `sections`   | Array containing best sections of a train to be on for a fast exit. Possible values in array: [`"front"`, `"middle"`, `"back"`]<sup>[2]</sup>.                                          |
-| `carriage`   | Integer representing best carriage from the front of the train to be on for a fast exit<sup>[2][3]</sup>.                                                                                |
-| `door`       | Integer representing best door from the front of the carriage to be on for a fast exit<sup>[2][3]</sup>.                                                                                |
+| `carriage`   | Integer representing best carriage from the front of the train to be on for a fast exit<sup>[2][4]</sup>.                                                                                |
+| `door`       | Integer representing best door from the front of the carriage to be on for a fast exit<sup>[2][4]</sup>.                                                                                |
 
 ***
 
 <sup>[1]</sup> If you specify `platform_no`, this value is equal to the value you specified. If you specified `previous_id`, this will contain a prediction of what platform the train may arrive on. If we are unable to predict the single platform, this value will be an array containing all the possible platforms.  
 <sup>[2]</sup> When you specify `previous_id` instead of a `platform_no`, this value may be equal to `null` for some stations if we are unable to accurately predict what platform the train will arrive at.  
-<sup>[3]</sup> If the exit off the platform is large, or two platforms are adjacent to each other, the `carriage` and/or `door` may be equal to null (`door` will never be specified if carriage is `null`).
+<sup>[3]</sup> There are specific exit naming rules that we follow, so you can programmatically determine what each exit leads to. [More info](https://gogle.com).  
+<sup>[4]</sup> If the exit off the platform is large, or two platforms are adjacent to each other, the `carriage` and/or `door` may be equal to null (`door` will never be specified if carriage is `null`).
 
 ***
 
