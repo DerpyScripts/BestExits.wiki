@@ -36,8 +36,7 @@ https://arturs.site/apis/bestexits/platform/exits
 | ------------ | ------------------------------------------------------------------------ |
 | `name`       | The name of the exit off the platform<sup>[3]</sup>.                     |
 | `type`       | Type of exit. Possible values: [`"exit"`, `"interchange"`].              |
-| `mode`       | Travel mode of the next platform. Possible values: [`"underground"`, `"overground"`, `"dlr"`, `"tfl-rail"`, `"national-rail"`]                                                          |
-| `line`       | Tube line if `mode` is `"underground"` (separated by commas in alphabetical order if more than one line use the platform(s)), National Rail line (as defined in the TfL API) if `mode` is `"national-rail", `null` for any other value.                                                               |
+| `line`       | Line IDs (as defined by the TfL API) of the trains that use the platform(s) lead to by this exit.                                                                                     |
 | `direction`  | Direction of next platform. Possible values: [`"northbound"`, `"eastbound"`, `"southbound"`, `"westbound"`, `null`]. Null if there are multiple platforms that don't go in the same direction. |
 | `sections`   | Array containing best sections of a train to be on for a fast exit. Possible values in array: [`"front"`, `"middle"`, `"back"`]<sup>[2]</sup>.                                          |
 | `carriage`   | Integer representing best carriage from the front of the train to be on for a fast exit<sup>[2][4]</sup>.                                                                                |
