@@ -11,6 +11,7 @@ The stations listed below will not return any information regarding the predicte
 | Charing Cross                  | Northbound Northern line and northbound Bakerloo line                      |
 | Embankment                     | Northern line and Bakerloo line platforms                                  |
 | Waterloo                       | Southbound Northern line and southbound Bakerloo line                      |
+| Baker Street                   | Northbound Metropolitan line and westbound Circle/H&C line                 |
 
 ### Other smaller issues
 Predictions are loose and unspecific for any station where one line uses more than one platform in one direction. This will almost always set the door opening side value to null, and will usually also remove the door and carriage if the exits for the different platforms don't line up to each other.  
