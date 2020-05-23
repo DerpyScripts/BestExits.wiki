@@ -11,3 +11,4 @@ All data must be passed as query parameters, and you must send the request using
 
 ### Authentication
 At present, data is free to access so authentication is not necessary. However, rate limiting may be introduced in the future so it is recommended that you contact me ([Twitter](https://twitter.com/derpyscripts)/[Instagram](https://instagram.com/arturs.dob)) to get a personal API key which will prevent rate limiting. The API key must be passed in the optional query parameter `api_key`.
+> When using an API key, it's recommended that you make your requests server-side, so that users can't find and use your key.
