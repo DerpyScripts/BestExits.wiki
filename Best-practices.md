@@ -5,9 +5,9 @@
 
 **1)** Show the sections of a train, placing emphasis on the best areas to board for a fast exit at the destination.  
 **2)** If there is an interchange to an adjacent platform that covers a large area of the train, the API will return multiple sections.  
-**3)** If you have know in what direction the train will arrive at the start of the journey in relation to the platform, you should show this by changing the direction of the train so that the user knows at what end the front of the train will stop.  
+**3)** If you know in what direction the train will arrive at the start of the journey in relation to the platform, you should show this by changing the direction of the train so that the user knows at what end the front of the train will stop.  
 **4)** If the entire length of the train stops adjacent to an interchange, the API will return all 3 sections of the train. In this case, either inform the user that they can board any part of the train, or simply do not show the recommendation at all, as showing all 3 sections is redundant.  
-**5)** If information for the station is not available, or if the API cannot predict at what platform the train will arrive at, no data is returned. In this case, you should not show any recommendation so as to not confuse the user.
+**5)** If information for the station is not available, or if the API cannot predict at what platform the train will arrive at, no data is returned. In this case, you should not show any recommendation so as not to confuse the user.
 
 ***
 

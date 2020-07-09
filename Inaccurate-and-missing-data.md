@@ -1,8 +1,8 @@
 # Inaccurate and missing data
-Due to how data is collected, store, and processed before being served, the API is unable to provide platform and exit predictions for some stations and some specific platforms.  
+Due to how data is collected, stored, and processed before being served, the API is unable to provide platform and exit predictions for some stations and some specific platforms.  
 This is usually due to one line using a large number of platforms at one station, or multiple lines sharing the same route while having separate platforms.
 The stations listed below will not return any information regarding the predicted platform number, door opening side, nor the best sections, carriages, and doors to be at for a fast exit. No error will be thrown, the values will simply be equal to null. An array of possible platforms will usually still be provided, but no specific prediction will be made.
-> This list will be updated as new data is collected, and some stations may be removed as I improve the prediction algorithm which may involve changes to the API parameters.
+> Most issues in the table below will be fixed in the near future with the addition of an optional 'line' parameter, that will make predicting platforms easier. They will still return no data if this parameter is not used.
 
 | Station                        | Lines/Platforms                                                            |
 | ------------------------------ | -------------------------------------------------------------------------- |

@@ -6,6 +6,7 @@ https://arturs.site/apis/bestexits
 Followed by one of the following endpoints:
 * [/platform/predict](https://github.com/DerpyScripts/BestExits/wiki/Predict-platform-that-train-will-stop-at)
 * [/platform/exits](https://github.com/DerpyScripts/BestExits/wiki/Predict-the-best-exits-from-a-train)
+* [/platform/interchanges]()
 
 All data must be passed as query parameters, and you must send the request using the GET method. Any other method will be rejected.
 
