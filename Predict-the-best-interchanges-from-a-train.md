@@ -57,7 +57,7 @@ https://arturs.site/apis/bestexits/platform/interchanges
 ```
 https://arturs.site/apis/bestexits/platform/interchanges?station_id=940GZZLUGFD&platform_no=1&api_key=210c6efe0436ffd1bb28bf236ad75f83
 ```
-This will return the best exits from platform 1 (westbound) at Greenford (GFD). In this case there is only one interchange exit, to a GWR platform. The best carriage and door are null for the interchange<sup>[3]</sup> because the two platforms are adjacent.
+This will return the best exits from platform 1 (westbound) at Greenford (GFD). In this case there is only one interchange exit, to a GWR platform. The best carriage and door are null for the interchange<sup>[3]</sup> because the two platforms are adjacent. The street level exit has been omitted (see [/platform/exits](https://github.com/DerpyScripts/BestExits/wiki/Predict-the-best-exits-from-a-train) for exits).
 
 #### Response
 ```json
