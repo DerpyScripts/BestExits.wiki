@@ -37,8 +37,8 @@ https://arturs.site/apis/bestexits/platform/interchanges
 | Parameter | Value |
 | --------- | ----- |
 | `name` | The name of the exit off the platform<sup>[3]</sup>. |
-| `type` | Will always be `"exit"` |
-| `interchange_line` | Line IDs (as defined by the TfL API) of the trains that use the platform(s) lead to by this exit. |
+| `type` | Will always be `"interchange"` |
+| `interchange_lines` | Line IDs (as defined by the TfL API) of the trains that use the platform(s) lead to by this exit. |
 | `interchange_direction` | Direction of interchange platform(s). Possible values: [`"northbound"`, `"eastbound"`, `"southbound"`, `"westbound"`, `null`]. Null if there are multiple platforms that don't go in the same direction. |
 | `sections` | Array containing best sections of a train to be on for a fast exit. Possible values inside array: [`"front"`, `"middle"`, `"back"`]<sup>[2]</sup>. |
 | `carriage` | Integer representing best carriage from the front of the train to be on for a fast exit<sup>[2][4]</sup>. |
@@ -68,9 +68,9 @@ This will return the best exits from platform 1 (westbound) at Greenford (GFD). 
   "side": "right",
   "exits": [
     {
-      "name": "National Rail platform",
+      "name": null,
       "type": "interchange",
-      "interchange_line": "great-western-railway",
+      "interchange_lines": ["great-western-railway"],
       "interchange_direction": "southbound",
       "sections": ["middle", "back"],
       "carriage": null,

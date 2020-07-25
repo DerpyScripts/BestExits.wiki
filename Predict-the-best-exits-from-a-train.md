@@ -38,7 +38,7 @@ https://arturs.site/apis/bestexits/platform/exits
 | --------- | ----- |
 | `name` | The name of the exit off the platform<sup>[3]</sup>. |
 | `type` | Will always be `"exit"`. |
-| `interchange_line` | Will always be null for this endpoint. |
+| `interchange_lines` | Will always be null for this endpoint. |
 | `interchange_direction` | Will always be null for this endpoint. |
 | `sections` | Array containing best sections of a train to be on for a fast exit. Possible values inside array: [`"front"`, `"middle"`, `"back"`]<sup>[2]</sup>. |
 | `carriage` | Integer representing best carriage from the front of the train to be on for a fast exit<sup>[2][4]</sup>. |
@@ -70,7 +70,7 @@ This will return the best exits from platform 1 (westbound) at Greenford (GFD). 
     {
       "name": "Oldfield Lane South",
       "type": "exit",
-      "interchange_line": null,
+      "interchange_lines": null,
       "interchange_direction": null,
       "sections": ["front"],
       "carriage": 1,
