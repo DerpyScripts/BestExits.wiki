@@ -1,7 +1,5 @@
 # /platform/predict
-This endpoint returns the direction and platform number at which the train should arrive at.
-
-> Please note that this is an **experimental** API that is only available for _most_ Underground, Overground and DLR stations. This API cannot currently predict the platform for National Rail trains. If a train may stop at more than one platform and it is not possible to determine which one it will use, more than one platform is returned.
+This endpoint returns the platform direction and possible platform numbers at which the train could arrive at.
 
 ***
 
@@ -11,11 +9,11 @@ https://arturs.site/apis/bestexits/platform/predict
 ```
 
 ### Parameters
-| Parameter    | Description                                           | Example                          |
-| ------------ | ----------------------------------------------------- | -------------------------------- |
-| station_id   | The NAPTAN ID of the destination station              | 940GZZLUGFD                      |
-| previous_id  | The NAPTAN ID of the previous station along the route | 940GZZLUPER                      |
-| api_key      | Optional API key to stop rate-limiting                | 210c6efe0436ffd1bb28bf236ad75f83 |
+| Parameter | Description | Example |
+| --------- | ----------- | ------- |
+| station_id | The NAPTAN ID of the destination station | 940GZZLUGFD |
+| previous_id | The NAPTAN ID of the previous station along the route | 940GZZLUPER |
+| api_key | Optional API key to stop rate-limiting | 210c6efe0436ffd1bb28bf236ad75f83 |
 
 ***
 
@@ -68,10 +66,10 @@ This will return the platform number and direction of the train arriving at Bank
 ```
 
 #### Possible errors
-| Error message         | Explanation                                                                      |
-| --------------------- | -------------------------------------------------------------------------------- |
-| "Invalid api_key"     | The API key you submitted isn't valid. Contact for more information.             |
-| "Invalid station_id"  | `station_id` does not match an Underground, Overground or DLR station.           |
-| "Invalid previous_id" | `previous_id` doesn't match any stations adjacent to `station_id`.               |
-| "Data not available"  | Data for `station_id` hasn't been collected yet.                                 |
-| "Rate limit reached"  | Currently not used, but may be implemented in the future.                        |
+| Error message | Explanation |
+| ------------- | ----------- |
+| "Invalid api_key" | The API key you submitted isn't valid. Contact for more information. |
+| "Invalid station_id" | `station_id` does not match an Underground, Overground or DLR station. |
+| "Invalid previous_id" | `previous_id` doesn't match any stations adjacent to `station_id`. |
+| "Data not available" | Data for `station_id` hasn't been collected yet. |
+| "Rate limit reached" | You've made too many requests in the last 60 minutes |
