@@ -20,6 +20,4 @@
 
 ***
 
-If showing the best section of the train for the last leg of the journey, you should not show exits where the `exit.name` is equal to `null`, as those exits are for interchanges only. Similarly, you should not include exits where `exit.name` is not equal to null as those are street-level exits from the station, not interchanges.  
-In between two legs of a journey, you should only include the exit that matches the next leg of their journey, using `exit.mode`, `exit.line` and `exit.direction` to determine which one is relevant to the user.  
-For example, if the user is taking the Central line to Oxford Circus then taking the Victoria line down to Green Park, you should suggest the exit which leads down to the southbound Victoria line from the eastbound Central line platform, ignoring any exit that references the street-level exit or the Bakerloo line platforms.
+If showing the best section of the train for the last leg of the journey, you should use the /platform/exits endpoint to list the station's street-level exits. Similarly, in between 2 legs of a journey you should only use the /platform/interchanges endpoint to find the best exit for a user to connect to the next leg of their journey. You must only display the relevant interchange using the `exit.interchange_lines` and `exit.interchange_direction` properties, and discard any other exits.
