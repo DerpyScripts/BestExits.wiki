@@ -1,4 +1,17 @@
 # Inaccurate and missing data
+## Leading to incorrect exit/interchange
+For some stations, we have consciously lined up results to the wrong exit, as that would speed up the passenger's journey.
+
+For example, the Victoria line and Jubilee line interchanges for the Piccadilly line at Green Park will both line up with the street-level exit at the ends of the platform rather than the interchange exits, so that the passenger can cut their interchange time by going up to the exit then down to their next platform rather than going through the long tunnel that directly links the platforms.
+
+At the moment this only applies to interchanges to and from the Piccadilly line platforms at Green Park, but this page will be updated if any similar changes are made at other stations.
+
+### How to solve this
+This is intentional and so will not be changed.
+
+However, some passengers will obviously not know of the quicker interchange route, so you should present some sort of notice next to where you present our data. One way you can phrase this is:
+> For a quicker interchange at Green Park, follow the signs up to the exit, then make your way to the Jubilee line platform through the main ticket hall.
+
 ## Shared tracks and platforms
 Due to train lines crossing over, sharing platforms, and sometimes travelling along the same route, it is often difficult to predict at what platform a train will stop. This significantly decreases the quality of our results, meaning you will get less precise exit locations, if any.
 
