@@ -12,6 +12,8 @@ This is intentional and so will not be changed.
 However, some passengers will obviously not know of the quicker interchange route, so you should present some sort of notice next to where you present our data. One way you can phrase this is:
 > For a quicker interchange at Green Park, follow the signs up to the exit, then make your way to the Jubilee line platform through the main ticket hall.
 
+If you find such errors at stations not listed above, please submit a Github issue so we can resolve this.
+
 ## Shared tracks and platforms
 Due to train lines crossing over, sharing platforms, and sometimes travelling along the same route, it is often difficult to predict at what platform a train will stop. This significantly decreases the quality of our results, meaning you will get less precise exit locations, if any.
 
